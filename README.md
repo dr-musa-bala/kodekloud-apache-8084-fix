@@ -252,15 +252,3 @@ curl http://stapp01:8084
 
 Documented by: **Dr. Musa Bala Audu**
 
-```
-
-If you want, I can also:
-- turn this into a **clean incident report format** (Impact → Timeline → Root cause → Fix → Prevention),
-- add **screenshots/terminal output sections** (recommended for GitHub authenticity),
-- and create a **short “TL;DR fix”** at the top for recruiters.
-```
-
-### 5) Minimal + secure fix: allow only TCP/8084 before REJECT
-
-
-
